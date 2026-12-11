@@ -1,0 +1,25 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="EOi-MaDEBGKAJ_-xhcVL">
+    <mxGraphModel dx="1649" dy="910" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="-_Ggd0a2wGKm5z_6XWVk-1" parent="1" style="whiteSpace=wrap;html=1;rounded=1;roundedPerimeter=1;dashed=1;" value="" vertex="1">
+          <mxGeometry height="550" width="340" x="60" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="-_Ggd0a2wGKm5z_6XWVk-2" parent="1" style="shape=image;html=1;verticalAlign=top;verticalLabelPosition=bottom;labelBackgroundColor=#ffffff;imageAspect=0;aspect=fixed;image=https://icons.diagrams.net/assets/integration/1/CSV_File.svg;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="123" width="95" x="182.5" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="-_Ggd0a2wGKm5z_6XWVk-4" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#FFFFFF,#FFFFFF);" value="&lt;span style=&quot;font-family: monospace; text-align: start; white-space: nowrap;&quot;&gt;&lt;font style=&quot;font-size: 17px;&quot;&gt;WeatherEvents_Jan2016-Dec2022&lt;/font&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="130" width="180" x="140" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="-_Ggd0a2wGKm5z_6XWVk-6" parent="1" style="whiteSpace=wrap;html=1;rounded=1;roundedPerimeter=1;dashed=1;" value="" vertex="1">
+          <mxGeometry height="550" width="710" x="530" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="-_Ggd0a2wGKm5z_6XWVk-7" parent="1" style="image;sketch=0;aspect=fixed;html=1;align=center;fontSize=12;image=img/lib/mscae/Docker.svg;points=[[0.522,0,0],[0.496,1,0],[0.01,0.89,0],[0.99,0.803,0],[0.985,0.244,0],[0.912,0.997,0],[0.038,0.972,0],[0.295,0.107,0]];labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="77.9" width="95" x="1090" y="40" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

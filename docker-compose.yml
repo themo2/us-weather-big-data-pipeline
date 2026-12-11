@@ -1,0 +1,95 @@
+services:
+  namenode:
+    image: apache/hadoop:3.3.6
+    container_name: namenode
+    hostname: namenode
+    user: root
+    command:
+      - bash
+      - -c
+      - |
+        if [ ! -f /tmp/hadoop-root/dfs/name/current/VERSION ]; then
+          hdfs namenode -format -nonInteractive
+        fi
+        exec hdfs namenode
+    ports:
+      - "9870:9870"   # HDFS Web UI
+      - "8020:8020"   # HDFS RPC
+    env_file:
+      - ./config
+    environment:
+      ENSURE_NAMENODE_DIR: "/tmp/hadoop-root/dfs/name"
+    volumes:
+      - hdfs_namenode:/tmp/hadoop-root/dfs/name
+      - ./data:/data
+      - ./mapreduce:/mapreduce
+    networks:
+      - bda-net
+
+  datanode:
+    image: apache/hadoop:3.3.6
+    container_name: datanode
+    hostname: datanode
+    user: root
+    command: ["hdfs", "datanode"]
+    env_file:
+      - ./config
+    volumes:
+      - hdfs_datanode:/tmp/hadoop-root/dfs/data
+    depends_on:
+      - namenode
+    networks:
+      - bda-net
+
+  resourcemanager:
+    image: apache/hadoop:3.3.6
+    container_name: resourcemanager
+    hostname: resourcemanager
+    command: ["yarn", "resourcemanager"]
+    ports:
+      - "8088:8088"   # YARN Web UI
+    env_file:
+      - ./config
+    depends_on:
+      - namenode
+    networks:
+      - bda-net
+
+  nodemanager:
+    image: apache/hadoop:3.3.6
+    container_name: nodemanager
+    hostname: nodemanager
+    command: ["yarn", "nodemanager"]
+    env_file:
+      - ./config
+    depends_on:
+      - resourcemanager
+    networks:
+      - bda-net
+
+  jupyter:
+      image: quay.io/jupyter/pyspark-notebook:latest
+      container_name: pyspark-jupyter
+      hostname: jupyter
+      ports:
+        - "8888:8888"   # JupyterLab
+        - "4040:4040"   # Spark UI (active while a SparkSession is running)
+      environment:
+        - JUPYTER_ENABLE_LAB=yes
+        - JUPYTER_TOKEN=bda
+      volumes:
+        - ./notebooks:/home/jovyan/work
+        - ./data:/home/jovyan/data
+      depends_on:
+        - namenode
+        - datanode
+      networks:
+        - bda-net
+
+volumes:
+  hdfs_namenode:
+  hdfs_datanode:
+
+networks:
+  bda-net:
+    driver: bridge
