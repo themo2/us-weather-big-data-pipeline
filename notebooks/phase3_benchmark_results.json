@@ -9,10 +9,10 @@
         "implementations": [
           {
             "name": "Pandas",
-            "median_seconds": 0.140157,
+            "median_seconds": 0.138033,
             "run_seconds": [
-              0.142627,
-              0.137688
+              0.136444,
+              0.139621
             ],
             "correct": true,
             "counts": {
@@ -27,10 +27,10 @@
           },
           {
             "name": "Hadoop MapReduce",
-            "median_seconds": 3.836924,
+            "median_seconds": 3.73275,
             "run_seconds": [
-              3.862006,
-              3.811841
+              3.735065,
+              3.730436
             ],
             "correct": true,
             "counts": {
@@ -45,10 +45,10 @@
           },
           {
             "name": "PySpark RDD",
-            "median_seconds": 5.346425,
+            "median_seconds": 5.38202,
             "run_seconds": [
-              5.202836,
-              5.490015
+              5.240318,
+              5.523723
             ],
             "correct": true,
             "counts": {
@@ -63,10 +63,10 @@
           },
           {
             "name": "PySpark DataFrame",
-            "median_seconds": 0.458619,
+            "median_seconds": 0.640084,
             "run_seconds": [
-              0.513989,
-              0.40325
+              0.876053,
+              0.404115
             ],
             "correct": true,
             "counts": {
@@ -87,10 +87,10 @@
         "implementations": [
           {
             "name": "Pandas",
-            "median_seconds": 1.15446,
+            "median_seconds": 1.122998,
             "run_seconds": [
-              1.160381,
-              1.14854
+              1.144995,
+              1.101002
             ],
             "correct": true,
             "counts": {
@@ -105,10 +105,10 @@
           },
           {
             "name": "Hadoop MapReduce",
-            "median_seconds": 11.832272,
+            "median_seconds": 12.099406,
             "run_seconds": [
-              11.787428,
-              11.877116
+              11.644459,
+              12.554353
             ],
             "correct": true,
             "counts": {
@@ -123,10 +123,10 @@
           },
           {
             "name": "PySpark RDD",
-            "median_seconds": 11.19498,
+            "median_seconds": 10.322694,
             "run_seconds": [
-              11.099784,
-              11.290175
+              10.462859,
+              10.182529
             ],
             "correct": true,
             "counts": {
@@ -141,10 +141,10 @@
           },
           {
             "name": "PySpark DataFrame",
-            "median_seconds": 0.769284,
+            "median_seconds": 0.708998,
             "run_seconds": [
-              0.930926,
-              0.607643
+              0.766777,
+              0.651219
             ],
             "correct": true,
             "counts": {
@@ -165,10 +165,10 @@
         "implementations": [
           {
             "name": "Pandas",
-            "median_seconds": 9.998042,
+            "median_seconds": 9.516271,
             "run_seconds": [
-              10.03651,
-              9.959574
+              9.421796,
+              9.610746
             ],
             "correct": true,
             "counts": {
@@ -183,10 +183,10 @@
           },
           {
             "name": "Hadoop MapReduce",
-            "median_seconds": 95.002295,
+            "median_seconds": 107.458627,
             "run_seconds": [
-              107.045652,
-              82.958939
+              113.949907,
+              100.967347
             ],
             "correct": true,
             "counts": {
@@ -201,10 +201,10 @@
           },
           {
             "name": "PySpark RDD",
-            "median_seconds": 79.163447,
+            "median_seconds": 70.895883,
             "run_seconds": [
-              75.461747,
-              82.865146
+              71.29264,
+              70.499126
             ],
             "correct": true,
             "counts": {
@@ -219,10 +219,10 @@
           },
           {
             "name": "PySpark DataFrame",
-            "median_seconds": 3.734303,
+            "median_seconds": 2.931747,
             "run_seconds": [
-              4.012474,
-              3.456132
+              2.898393,
+              2.9651
             ],
             "correct": true,
             "counts": {
