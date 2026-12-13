@@ -80,6 +80,7 @@ services:
       volumes:
         - ./notebooks:/home/jovyan/work
         - ./data:/home/jovyan/data
+        - ./media:/home/jovyan/media:ro
       depends_on:
         - namenode
         - datanode
