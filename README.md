@@ -38,3 +38,21 @@ lists the uploaded file.
 ```bash
 docker compose down
 ```
+
+## Run the performance comparison
+
+From the repository root, run the benchmark on the host machine. It compares
+Pandas, Hadoop Streaming MapReduce, PySpark RDDs, and PySpark DataFrames on
+100,000 rows, 1,000,000 rows, and the full dataset:
+
+```powershell
+python notebooks\run_phase3_benchmark.py
+```
+
+The host needs Python with Pandas, PySpark, and Matplotlib, Java, and Docker.
+The script writes `notebooks/phase3_benchmark_results.json` and
+`notebooks/phase3_benchmark_timing.png`; open
+`notebooks/phase3_comparsion.ipynb` in Jupyter and run its display cells for
+the result tables, chart, and interpretation. Hadoop is measured with
+`LocalJobRunner` in a temporary container, so its timings do not represent a
+distributed HDFS/YARN cluster.

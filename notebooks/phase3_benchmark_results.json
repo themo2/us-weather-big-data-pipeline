@@ -1,0 +1,256 @@
+{
+  "dataset": {
+    "filename": "WeatherEvents_Jan2016-Dec2022.csv",
+    "bytes": 1085964816,
+    "sizes": [
+      {
+        "rows": 100000,
+        "input_bytes": 12354649,
+        "implementations": [
+          {
+            "name": "Pandas",
+            "median_seconds": 0.140157,
+            "run_seconds": [
+              0.142627,
+              0.137688
+            ],
+            "correct": true,
+            "counts": {
+              "Cold": 1576,
+              "Fog": 20308,
+              "Hail": 46,
+              "Precipitation": 1943,
+              "Rain": 59261,
+              "Snow": 16344,
+              "Storm": 522
+            }
+          },
+          {
+            "name": "Hadoop MapReduce",
+            "median_seconds": 3.836924,
+            "run_seconds": [
+              3.862006,
+              3.811841
+            ],
+            "correct": true,
+            "counts": {
+              "Cold": 1576,
+              "Fog": 20308,
+              "Hail": 46,
+              "Precipitation": 1943,
+              "Rain": 59261,
+              "Snow": 16344,
+              "Storm": 522
+            }
+          },
+          {
+            "name": "PySpark RDD",
+            "median_seconds": 5.346425,
+            "run_seconds": [
+              5.202836,
+              5.490015
+            ],
+            "correct": true,
+            "counts": {
+              "Cold": 1576,
+              "Fog": 20308,
+              "Hail": 46,
+              "Precipitation": 1943,
+              "Rain": 59261,
+              "Snow": 16344,
+              "Storm": 522
+            }
+          },
+          {
+            "name": "PySpark DataFrame",
+            "median_seconds": 0.458619,
+            "run_seconds": [
+              0.513989,
+              0.40325
+            ],
+            "correct": true,
+            "counts": {
+              "Cold": 1576,
+              "Fog": 20308,
+              "Hail": 46,
+              "Precipitation": 1943,
+              "Rain": 59261,
+              "Snow": 16344,
+              "Storm": 522
+            }
+          }
+        ]
+      },
+      {
+        "rows": 1000000,
+        "input_bytes": 124796915,
+        "implementations": [
+          {
+            "name": "Pandas",
+            "median_seconds": 1.15446,
+            "run_seconds": [
+              1.160381,
+              1.14854
+            ],
+            "correct": true,
+            "counts": {
+              "Cold": 28353,
+              "Fog": 232274,
+              "Hail": 359,
+              "Precipitation": 17563,
+              "Rain": 562117,
+              "Snow": 149836,
+              "Storm": 9498
+            }
+          },
+          {
+            "name": "Hadoop MapReduce",
+            "median_seconds": 11.832272,
+            "run_seconds": [
+              11.787428,
+              11.877116
+            ],
+            "correct": true,
+            "counts": {
+              "Cold": 28353,
+              "Fog": 232274,
+              "Hail": 359,
+              "Precipitation": 17563,
+              "Rain": 562117,
+              "Snow": 149836,
+              "Storm": 9498
+            }
+          },
+          {
+            "name": "PySpark RDD",
+            "median_seconds": 11.19498,
+            "run_seconds": [
+              11.099784,
+              11.290175
+            ],
+            "correct": true,
+            "counts": {
+              "Cold": 28353,
+              "Fog": 232274,
+              "Hail": 359,
+              "Precipitation": 17563,
+              "Rain": 562117,
+              "Snow": 149836,
+              "Storm": 9498
+            }
+          },
+          {
+            "name": "PySpark DataFrame",
+            "median_seconds": 0.769284,
+            "run_seconds": [
+              0.930926,
+              0.607643
+            ],
+            "correct": true,
+            "counts": {
+              "Cold": 28353,
+              "Fog": 232274,
+              "Hail": 359,
+              "Precipitation": 17563,
+              "Rain": 562117,
+              "Snow": 149836,
+              "Storm": 9498
+            }
+          }
+        ]
+      },
+      {
+        "rows": 8627181,
+        "input_bytes": 1085964816,
+        "implementations": [
+          {
+            "name": "Pandas",
+            "median_seconds": 9.998042,
+            "run_seconds": [
+              10.03651,
+              9.959574
+            ],
+            "correct": true,
+            "counts": {
+              "Cold": 232192,
+              "Fog": 2014190,
+              "Hail": 2927,
+              "Precipitation": 157186,
+              "Rain": 5000794,
+              "Snow": 1158575,
+              "Storm": 61317
+            }
+          },
+          {
+            "name": "Hadoop MapReduce",
+            "median_seconds": 95.002295,
+            "run_seconds": [
+              107.045652,
+              82.958939
+            ],
+            "correct": true,
+            "counts": {
+              "Cold": 232192,
+              "Fog": 2014190,
+              "Hail": 2927,
+              "Precipitation": 157186,
+              "Rain": 5000794,
+              "Snow": 1158575,
+              "Storm": 61317
+            }
+          },
+          {
+            "name": "PySpark RDD",
+            "median_seconds": 79.163447,
+            "run_seconds": [
+              75.461747,
+              82.865146
+            ],
+            "correct": true,
+            "counts": {
+              "Cold": 232192,
+              "Fog": 2014190,
+              "Hail": 2927,
+              "Precipitation": 157186,
+              "Rain": 5000794,
+              "Snow": 1158575,
+              "Storm": 61317
+            }
+          },
+          {
+            "name": "PySpark DataFrame",
+            "median_seconds": 3.734303,
+            "run_seconds": [
+              4.012474,
+              3.456132
+            ],
+            "correct": true,
+            "counts": {
+              "Cold": 232192,
+              "Fog": 2014190,
+              "Hail": 2927,
+              "Precipitation": 157186,
+              "Rain": 5000794,
+              "Snow": 1158575,
+              "Storm": 61317
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "environment": {
+    "python": "3.12.0",
+    "pandas": "2.1.3",
+    "matplotlib": "3.8.1",
+    "pyspark": "4.2.0",
+    "hadoop_image": "apache/hadoop:3.3.6"
+  },
+  "methodology": {
+    "task": "Count non-empty weather events by Type.",
+    "sample_strategy": "Exact logical CSV prefixes; full original file for the largest size.",
+    "repetitions": "One unmeasured 100,000-row warm-up per method; two measured runs per size with rotated method order.",
+    "timing": "Wall-clock input read, parse, aggregate, and result collection. Spark session and Docker container startup are excluded.",
+    "hadoop_mode": "Hadoop Streaming LocalJobRunner in one isolated container; not a distributed HDFS/YARN benchmark."
+  }
+}
